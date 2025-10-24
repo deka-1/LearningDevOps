@@ -7,7 +7,11 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
+<<<<<<< HEAD
           Edit <code>src/App.js</code> and save to reload. Daniel for DevOps learning git. He will be the best. this is a new branch fix name. I need sugar.
+=======
+          Edit <code>src/App.js</code> and save to reload. Daniel for DevOps learning git. He will be the best. this is a new branch fix name. New Text Edit
+>>>>>>> UdateText
         </p>
         <a
           className="App-link"
